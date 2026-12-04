@@ -7,3 +7,4 @@ if [ "$USAGE" -ge "$THRESHOLD" ]; then
   exit 1
 fi
 echo "OK: disk ${USAGE}% dolub"
+#dəyişiklik et
